@@ -1,0 +1,12 @@
+<header>
+    <h1>💖 Nos chansons 💖</h1>
+    <nav>
+        {% if user.is_authenticated %}
+            <a href="{% url 'home' %}">Accueil</a>
+            <a href="{% url 'add_song' %}">Ajouter</a>
+            <a href="{% url 'deconnection' %}">Se déconnecter</a>
+        {% else %}
+            <a href="{% url 'login' %}">Se connecter</a>
+        {% endif %}
+    </nav>
+</header>

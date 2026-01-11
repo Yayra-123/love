@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block title %}Nos Chansons 💕{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>Nos chansons 💕</h2>
+        <p>
+            Je ne suis pas très fort avec les mots…
+            alors j’ai préféré te montrer quelque chose.
+            Ces chansons dissent ce que mon cœur ressent.
+        </p>
+    {% for song in songs %}
+        
+        <div class="song">
+            <h3>{{ song.title }}</h3>
+            <iframe
+                width="100%"
+                height="315"
+                src="{{ song.embed_url }}"
+                title="{{ song.title }}"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+
+
+
+        </div>
+    {% empty %}
+        <p>Aucune chanson pour le moment 💔</p>
+    {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Juste Nous Deux 💖{% endblock %}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS global -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    
+    <!-- JS cœurs animés -->
+    <script src="{% static 'js/hearts.js' %}" defer></script>
+</head>
+<body>
+
+    <!-- Header commun -->
+    {% include 'partials/header.html' %}
+
+    <!-- Contenu principal -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer commun -->
+    {% include 'partials/footer.html' %}
+
+</body>
+</html>

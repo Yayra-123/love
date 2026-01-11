@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block title %}À bientôt 💕{% endblock %}
+
+{% block content %}
+<div class="container" style="text-align:center; padding: 50px 20px;">
+    <h2>Merci pour ce moment 💖</h2>
+    <p style="font-size:1.2rem; opacity:0.85; line-height:1.7; margin-bottom:30px;">
+        Tu es maintenant déconnecté.  
+        Reviens vite pour écouter nos chansons et partager des moments doux.
+    </p>
+
+    <a href="{% url 'login' %}" style="
+        display:inline-block;
+        background-color:pink;
+        color:white;
+        padding:12px 25px;
+        border-radius:8px;
+        font-weight:bold;
+        text-decoration:none;
+        font-size:1rem;
+        transition:0.3s;
+    " onmouseover="this.style.opacity=0.8" onmouseout="this.style.opacity=1">
+        Reconnexion 💌
+    </a>
+
+</div>
+{% endblock %}

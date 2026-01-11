@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion 💖</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body class="center">
+
+    <form method="POST" class="card">
+        {% csrf_token %}
+        <h2>💖 Juste Nous Deux 💖</h2>
+
+        <input type="text" name="username" placeholder="Nom d'utilisateur" required>
+        <input type="password" name="password" placeholder="Mot de passe" required>
+        <button type="submit">Se connecter 💕</button>
+
+        {% if form.errors %}
+            <p class="error">Nom d'utilisateur ou mot de passe incorrect 💔</p>
+        {% endif %}
+    </form>
+
+</body>
+</html>

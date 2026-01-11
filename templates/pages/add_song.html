@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Ajouter une Chanson 💖{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>Ajouter une chanson 💖</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Ajouter 💕</button>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+header,
+footer {
+    text-align: center;
+    background-color: #111;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+p {
+    font-size: 1.2rem;
+    opacity: 0.85;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+header nav a {
+    color: pink;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+    text-align: center;
+}
+
+.song {
+    margin: 30px auto;
+    max-width: 600px;
+}
+
+button {
+    background-color: pink;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input {
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: none;
+    width: 200px;
+}
+
+/* =========================
+   VERSION TELEPHONE
+   ========================= */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    header,
+    footer {
+        padding: 15px 10px;
+    }
+
+    header h1 {
+        font-size: 1.4rem;
+    }
+
+    header nav {
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+        justify-content: center;
+    }
+
+    header nav a {
+        margin: 0;
+        font-size: 0.8rem;
+    }
+
+    p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    .container {
+        padding: 15px 10px;
+    }
+
+    .song {
+        width: 100%;
+        max-width: 100%;
+        margin: 20px 0;
+    }
+
+    .song iframe {
+        width: 100%;
+        height: 220px;
+        border-radius: 10px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 1rem;
+        border-radius: 8px;
+    }
+
+
+    input {
+        width: 90% !important;
+        padding: 10px;
+        font-size: 1rem;
+    }
+}
